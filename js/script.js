@@ -133,7 +133,7 @@ document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') closeModal();
 });
 
-// ---------- 7. 연락 폼 (실제 전송 없이 안내만) ----------
+// ---------- 7. 연락 폼 ----------
 const form = document.querySelector('#contact-form');
 const formMessage = document.querySelector('#form-message');
 
