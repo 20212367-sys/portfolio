@@ -1116,12 +1116,6 @@ section {
     }
 }
 
-/* 작성 전 표시 (제출 전 삭제) */
-.todo {
-    color: #d33;
-    font-weight: 600;
-}
-
 /* 사진 바로 뒤에 오는 글: 사진 위 간격과 같게 */
 .modal-content img + p {
     margin-top: 16px;
