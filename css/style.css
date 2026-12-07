@@ -1,7 +1,3 @@
-/* =========================================================
-   고수아 포트폴리오 · style.css
-   ========================================================= */
-
 /* ---------- 기본 설정 ---------- */
 * {
     margin: 0;
@@ -21,7 +17,6 @@ body {
     word-break: keep-all;
 }
 
-/* 모달이 열려 있을 때 뒤 화면 스크롤 막기 */
 body.no-scroll {
     overflow: hidden;
 }
@@ -47,7 +42,6 @@ button {
     cursor: pointer;
 }
 
-/* 내용 폭: 가운데 정렬 + 최대 1120px */
 .container {
     width: 100%;
     max-width: 1120px;
@@ -67,7 +61,6 @@ button {
     color: #6b7280;
 }
 
-/* 라벨 앞의 파란 점 */
 .label::before {
     content: '';
     width: 8px;
@@ -136,7 +129,6 @@ section {
     transition: 0.3s;
 }
 
-/* 스크롤하면 흰 배경 + 아래 선 (JS가 scrolled 클래스를 붙임) */
 .header.scrolled {
     background-color: rgba(255, 255, 255, 0.95);
     border-bottom: 1px solid #e5e7eb;
@@ -153,7 +145,6 @@ section {
     color: #001a4b;
 }
 
-/* 물결 두 줄을 글자 아래에 두고, 위아래로 번갈아 출렁이게 */
 .logo .wave {
     position: absolute;
     left: 0;
@@ -201,7 +192,6 @@ section {
     color: #355FAB;
 }
 
-/* 햄버거 버튼은 PC에서 숨김 */
 .hamburger {
     display: none;
     background: none;
@@ -232,7 +222,6 @@ section {
     line-height: 1.25;
 }
 
-/* 타이핑 문장은 파란색, 한 줄 차지 */
 .typed-line {
     display: block;
     color: #355FAB;
@@ -252,7 +241,6 @@ section {
     gap: 16px;
 }
 
-/* 직접 만든 애니메이션: 통통 튀는 아래 화살표 */
 .scroll-down {
     position: absolute;
     left: 50%;
@@ -284,7 +272,6 @@ section {
 }
 
 /* ---------- About ---------- */
-/* 모바일에서만 줄바꿈 */
 .m-br {
     display: none;
 }
@@ -303,7 +290,6 @@ section {
     flex: 0 0 400px;
 }
 
-/* 탭 버튼 */
 .tabs {
     display: flex;
     gap: 8px;
@@ -331,7 +317,6 @@ section {
     color: #fff;
 }
 
-/* 탭 패널: active인 것만 보이기 */
 .panel {
     display: none;
     font-size: 18px;
@@ -383,7 +368,6 @@ section {
     color: #6b7280;
 }
 
-/* 오른쪽: 사진 + 숫자 */
 .profile {
     display: block;
     width: 100%;
@@ -450,7 +434,6 @@ section {
     margin-bottom: 16px;
 }
 
-/* 칩 */
 .chips {
     display: flex;
     flex-wrap: wrap;
@@ -471,7 +454,6 @@ section {
     color: #6b7280;
 }
 
-/* 자격증 */
 .certs {
     margin-top: 48px;
 }
@@ -557,7 +539,6 @@ section {
     cursor: pointer;
 }
 
-/* 필터에서 숨길 때 (JS가 hide 클래스를 붙임) */
 .project-card.hide {
     display: none;
 }
@@ -634,7 +615,6 @@ section {
     text-decoration: underline;
 }
 
-/* 상세 내용은 화면에 보이지 않게 숨겨 둠 (모달에서만 사용) */
 .project-details {
     display: none;
 }
@@ -693,7 +673,6 @@ section {
     background-color: #e5e7eb;
 }
 
-/* 모달 안 내용 */
 .modal-content h3 {
     margin-top: 12px;
     font-size: 30px;
@@ -755,14 +734,12 @@ section {
     color: #9ca3af !important;
 }
 
-/* 성과 숫자 (큰 숫자 강조) */
 .stat-row {
     display: flex;
     gap: 12px;
     margin-top: 24px;
 }
 
-/* 단계마다 이미지가 붙는 목록 */
 .step-list > li {
     margin-bottom: 28px;
 }
@@ -772,12 +749,10 @@ section {
     display: block;
 }
 
-/* 숫자 카드 아래 글: 사진과 같은 간격 */
 .stat-row + p {
     margin-top: 16px;
 }
 
-/* 사진 두 장 나란히 */
 .img-pair {
     display: flex;
     gap: 12px;
@@ -788,6 +763,14 @@ section {
     width: 50%;
     height: 260px;
     object-fit: cover;
+}
+
+.modal-content img + p {
+    margin-top: 16px;
+}
+
+.modal-content .detail-note {
+    margin-top: 10px;
 }
 
 /* ---------- Contact ---------- */
@@ -910,16 +893,14 @@ section {
     background-color: #355FAB;
 }
 
-/* 화면이 1120px보다 좁을 때 헤더 양옆 여백 */
+/* ---------- 반응형: 1120px 이하 ---------- */
 @media (max-width: 1120px) {
     .header {
         padding: 0 24px;
     }
 }
 
-/* =========================================================
-   반응형: 768px 이하 (태블릿 · 휴대폰)
-   ========================================================= */
+/* ---------- 반응형: 768px 이하 ---------- */
 @media (max-width: 768px) {
 
     section {
@@ -934,7 +915,7 @@ section {
         font-size: 30px;
     }
 
-    /* 헤더: 햄버거 메뉴 */
+    /* ---------- Header ---------- */
     .header {
         height: 60px;
         padding: 0 20px;
@@ -963,12 +944,11 @@ section {
         font-size: 17px;
     }
 
-    /* JS가 gnb에 open 클래스를 붙이면 메뉴 보이기 */
     .gnb.open .menu {
         display: flex;
     }
 
-    /* Hero */
+    /* ---------- Hero ---------- */
     .hero-hello {
         font-size: 17px;
     }
@@ -981,7 +961,7 @@ section {
         font-size: 16px;
     }
 
-    /* About: 좌우 → 위아래 */
+    /* ---------- About ---------- */
     .about-inner {
         flex-direction: column;
         gap: 40px;
@@ -1005,12 +985,12 @@ section {
         max-width: 400px;
     }
 
-    /* 자격증: 한 줄에 하나 */
+    /* ---------- Skills ---------- */
     .cert-list {
         flex-direction: column;
     }
 
-    /* 작품 카드: 한 줄에 하나 */
+    /* ---------- Projects ---------- */
     .card-list {
         gap: 48px;
     }
@@ -1027,7 +1007,7 @@ section {
         font-size: 20px;
     }
 
-    /* 모달 */
+    /* ---------- 모달 ---------- */
     .modal-box {
         width: 94%;
         padding: 32px 22px;
@@ -1049,7 +1029,7 @@ section {
         height: 180px;
     }
 
-    /* Contact */
+    /* ---------- Contact ---------- */
     .contact-title {
         font-size: 30px;
     }
@@ -1073,7 +1053,7 @@ section {
     }
 }
 
-/* 아주 좁은 휴대폰 (375px 등) */
+/* ---------- 반응형: 375px ---------- */
 @media (max-width: 400px) {
 
     .hero-title {
@@ -1112,13 +1092,4 @@ section {
         flex-direction: column;
         gap: 8px;
     }
-}
-
-/* 사진 바로 뒤에 오는 글: 사진 위 간격과 같게 */
-.modal-content img + p {
-    margin-top: 16px;
-}
-
-.modal-content .detail-note {
-    margin-top: 10px;
 }
